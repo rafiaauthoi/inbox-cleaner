@@ -7,7 +7,10 @@ Wait actually I might want to-
 
 ## Demo
 
-![inbox-cleaner demo](demo.png)
+![demo 1](demo%201.png)
+![demo 2](demo%202.png)
+![demo 3](demo%203.png)
+![demo 4](demo%204.png)
 
 ## Features
 
